@@ -1,0 +1,61 @@
+﻿
+@{
+    ViewData["Title"] = "Оформление заказа";
+}
+
+<div class="text-center text-uppercase text-success mb-5 mt-5">
+    <h2 class="row-title">Оформление заказа</h2>
+</div>
+
+<div class="row justify-content-center mt-3">
+    <div class="col">
+        <table class="table table-borderless">
+            <thead>
+                <tr align="center">
+                    <th><h2>Информация о покупателе</h2></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="w-50 p-4">
+                        <p>
+                            <label>Имя</label><br />
+                            <input type="text" class="w-100" />
+                        </p>
+                         <p>
+                            <label>Фамилия</label><br />
+                            <input type="text" class="w-100" />
+                        </p>
+                        <p>
+                            <label>Отчество</label><br />
+                            <input type="text" class="w-100" />
+                        </p>
+                        <p>
+                            <label>Телефон</label><br />
+                            <input type="tel" class="w-100" />
+                        </p>
+                        <p>
+                            <label>Тип заказа: печать, наклейки, вывеска  (одно из трех значений)</label>
+                            <input type="text" class="w-100" />
+                        </p>
+                        <p>
+                            <label>Дата заказа</label>
+                            <input type="text" class="w-100" />
+                        </p>
+
+                    </td>
+
+                   
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="text-center">
+    <a class="btn btn-primary"
+       asp-controller="User"
+       asp-action="Save">
+        Сохранить
+    </a>
+</div>
